@@ -1,0 +1,51 @@
+========================================================================
+OGame — Extractor de Expediciones, Forma de Vida y Orión In-Game v1.2.2
+========================================================================
+
+¿PARA QUÉ SIRVE?
+----------------
+Script de solo lectura (NO realiza clics automáticos ni peticiones al
+servidor del juego) que analiza el área de Mensajes de OGame:
+  https://*.ogame.gameforge.com/game/index.php?page=ingame&component=messages
+
+Extrae SIN EXPONER Nick, Fecha, Coordenadas de flota/planeta ni
+Coordenadas de la anomalía:
+
+1. Expediciones estándar (tipo 41 — pestaña Expediciones):
+   - Enlace exacto de "Más detalles" (component=messagedetails&messageId=...)
+   - Recursos (Metal / Cristal / Deuterio), Materia Oscura o Naves en español.
+
+2. Expediciones de Forma de Vida (tipo 61 — pestaña Expediciones):
+   - Enlace exacto de "Más detalles"
+   - Artefactos hallados (cantidad y tamaño: Normal / Grande / Enorme)
+   - Descubrimiento de especie (Humanos, Rock'tal, Mecas, Kaelesh) y XP.
+
+3. Recompensas de Orión (tipo 76 — pestaña Otros):
+   - Memoria local persistente (localStorage) con ventana de hasta 14 HORAS
+     por universo para sumar entregas desfasadas provenientes de la misma
+     anomalía (sin duplicar mensajes aunque abras varias veces la pestaña).
+   - Al detectar una nueva recompensa o pulsar "🌌 Orión Foro (N)" en
+     cualquier entrega (incluida la última), copia al portapapeles y muestra
+     en pantalla el resumen acumulado con todos los enlaces "Más detalles"
+     de esa misma anomalía, ocultando completamente cualquier coordenada.
+
+Compatible con OGame nativo y con extensiones como OGame Nexus u OGLight.
+
+¿QUÉ AGREGA EN LA PANTALLA DE MENSAJES?
+---------------------------------------
+1. Botones inline en cada mensaje:
+   - "📋 Foro" (ámbar) en Expediciones (41)
+   - "🧬 Foro" (cian) en Forma de Vida (61)
+   - "🌌 Orión Foro (N)" (morado) en Recompensas de Orión (76), mostrando
+     el número N de entregas acumuladas de esa misma anomalía en 14h.
+2. Botón flotante "🚀 Expes / FdV / Orión" (esquina inferior izquierda):
+   Panel analizador con filtros (Todas / Solo Orión 14h / Solo Expediciones /
+   Solo Forma de Vida), botón "🧹 Limpiar Orión", enlaces a "Más detalles",
+   copiado para foro y exportación JSON.
+
+INSTALACIÓN / ACTUALIZACIÓN EN TAMPERMONKEY
+-------------------------------------------
+1. Abre Tampermonkey -> abre tu script (o crea uno nuevo).
+2. Reemplaza todo el contenido con "ogame-expedicion-mensajes.user.js" (v1.2.2).
+3. Guarda con Ctrl+S y recarga el área de Mensajes de OGame.
+========================================================================
