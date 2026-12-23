@@ -123,7 +123,12 @@ The script only runs on `?page=ingame&component=messages*` and introduces only t
 
   Direct image URL: `https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/01-expediciones-forma-de-vida.jpg`
 
-- **Screenshot 2 — Orion rewards (`Otros`) with accumulated counter `🌌 Orión Foro (N)`:** `[COMPLETAR: Sube la captura 2 y la enlazaremos como screenshots/02-orion-recompensas.jpg]`
+- **Screenshot 2 — Orion Anomaly Rewards (`Otros`) with accumulated 14h counter `🌌 Orión Foro (2)` + Confirmation Toast:**
+
+  ![Orion Anomaly Rewards accumulated 14h button and confirmation toast](https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/02-orion-recompensas.jpg)
+
+  Direct image URL: `https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/02-orion-recompensas.jpg`
+
 - **Screenshot 3 — Summary Panel (`🚀 Expes / FdV / Orión`):** `[COMPLETAR: Sube la captura 3 y la enlazaremos como screenshots/03-panel-resumen.jpg]`
 - **Demo / Example Output:**
 

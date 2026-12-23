@@ -35,6 +35,9 @@ A lightweight, **read-only** Tampermonkey / Violentmonkey userscript for OGame's
 ### Expeditions & Lifeform Discoveries (Inline Buttons + Copy Toast)
 ![Expeditions & Lifeform Discovery inline buttons and confirmation toast](./screenshots/01-expediciones-forma-de-vida.jpg)
 
+### Orion Anomaly Rewards (14h Local Accumulator + Multi-Link Copy Toast)
+![Orion Anomaly Rewards accumulated 14h button and confirmation toast](./screenshots/02-orion-recompensas.jpg)
+
 ---
 
 ## Example Output (Forum Format)
