@@ -17,7 +17,7 @@ GUÍA RÁPIDA ANTES DE PUBLICAR EN OGAME ORIGIN (BORRA ESTE BLOQUE AL PEGAR EN E
 - **Author / Team:** astac-dev `[COMPLETAR: añadir tu nick oficial en el foro OGame ES / Origin si deseas]`
 - **Website / Repository:** https://github.com/astac-dev/scriptexplforionforum
 - **Support / Contact:** https://github.com/astac-dev/scriptexplforionforum/issues `[COMPLETAR: añadir tu perfil del foro OGame ES / Origin o Discord]`
-- **License:** `[COMPLETAR: ej. MIT / GPL-3.0]`
+- **License:** MIT License (Free to use, author attribution required — see [LICENSE](https://github.com/astac-dev/scriptexplforionforum/blob/main/LICENSE))
 - **Download Link:** https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/ogame-expedicion-mensajes.user.js
 
 ---
@@ -176,7 +176,7 @@ Enlaces (Más detalles):
 
 # Source Availability
 
-- [x] **Open Source** *(si decides publicarlo en GitHub / GreasyFork; si prefieres otra opción, ajusta la casilla)*
+- [x] **Open Source**
 - [ ] Closed Source
 - [ ] Source available to reviewers upon request
 

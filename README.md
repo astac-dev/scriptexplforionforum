@@ -61,3 +61,9 @@ Enlaces (Más detalles):
 - **No external servers, no CDNs, no analytics/telemetry.**
 - **Only permission requested:** `@grant GM_setClipboard`.
 - **Unminified, unobfuscated plain JavaScript** for transparent OGame Origin review.
+
+---
+
+## License
+
+Released under the **[MIT License](./LICENSE)** — free to use, with author attribution required (`Copyright (c) 2026 astac-dev`).

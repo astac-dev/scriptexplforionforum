@@ -4,6 +4,7 @@
 // @version      1.2.2
 // @description  Analiza el área de mensajes de OGame (solo lectura DOM): extrae Expediciones (41), Forma de Vida (61) y Recompensas de Orión (76) con memoria local de 14 horas para acumular entregas desfasadas de la misma anomalía, sin exponer Nick, Fecha ni Coordenadas.
 // @author       astac-dev
+// @license      MIT
 // @homepageURL  https://github.com/astac-dev/scriptexplforionforum
 // @supportURL   https://github.com/astac-dev/scriptexplforionforum/issues
 // @downloadURL  https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/ogame-expedicion-mensajes.user.js
