@@ -38,6 +38,9 @@ A lightweight, **read-only** Tampermonkey / Violentmonkey userscript for OGame's
 ### Orion Anomaly Rewards (14h Local Accumulator + Multi-Link Copy Toast)
 ![Orion Anomaly Rewards accumulated 14h button and confirmation toast](./screenshots/02-orion-recompensas.jpg)
 
+### Summary Panel (`🚀 Expes / FdV / Orión`)
+![Summary Panel showing 14h accumulated Orion anomalies and export actions](./screenshots/03-panel-resumen.png)
+
 ---
 
 ## Example Output (Forum Format)

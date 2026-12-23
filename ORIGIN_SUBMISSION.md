@@ -129,7 +129,11 @@ The script only runs on `?page=ingame&component=messages*` and introduces only t
 
   Direct image URL: `https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/02-orion-recompensas.jpg`
 
-- **Screenshot 3 — Summary Panel (`🚀 Expes / FdV / Orión`):** `[COMPLETAR: Sube la captura 3 y la enlazaremos como screenshots/03-panel-resumen.jpg]`
+- **Screenshot 3 — Summary Panel (`🚀 Expes / FdV / Orión`) with 14h accumulated Orion anomalies (1–3 staggered deliveries) and individual `More details` links:**
+
+  ![Summary Panel showing 14h accumulated Orion anomalies and export actions](https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/03-panel-resumen.png)
+
+  Direct image URL: `https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/03-panel-resumen.png`
 - **Demo / Example Output:**
 
 ```text
