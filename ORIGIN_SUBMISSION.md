@@ -117,9 +117,14 @@ The script only runs on `?page=ingame&component=messages*` and introduces only t
 
 # Screenshots / Demo
 
-- **Screenshot 1 — Expeditions & Lifeform inline buttons:** `[COMPLETAR: Insertar imagen / enlace de captura en pestaña Expediciones]`
-- **Screenshot 2 — Orion rewards (`Otros`) with accumulated counter `🌌 Orión Foro (N)`:** `[COMPLETAR: Insertar imagen / enlace de captura en pestaña Otros]`
-- **Screenshot 3 — Summary Panel (`🚀 Expes / FdV / Orión`) and sample copied forum output:** `[COMPLETAR: Insertar imagen / enlace de captura del panel modal y ejemplo de salida]`
+- **Screenshot 1 — Expeditions & Lifeform Discovery inline buttons + Confirmation Toast:**
+
+  ![Expeditions & Lifeform Discovery inline buttons and confirmation toast](https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/01-expediciones-forma-de-vida.jpg)
+
+  Direct image URL: `https://raw.githubusercontent.com/astac-dev/scriptexplforionforum/main/screenshots/01-expediciones-forma-de-vida.jpg`
+
+- **Screenshot 2 — Orion rewards (`Otros`) with accumulated counter `🌌 Orión Foro (N)`:** `[COMPLETAR: Sube la captura 2 y la enlazaremos como screenshots/02-orion-recompensas.jpg]`
+- **Screenshot 3 — Summary Panel (`🚀 Expes / FdV / Orión`):** `[COMPLETAR: Sube la captura 3 y la enlazaremos como screenshots/03-panel-resumen.jpg]`
 - **Demo / Example Output:**
 
 ```text

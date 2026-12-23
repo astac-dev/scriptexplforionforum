@@ -30,6 +30,13 @@ A lightweight, **read-only** Tampermonkey / Violentmonkey userscript for OGame's
 
 ---
 
+## Screenshots
+
+### Expeditions & Lifeform Discoveries (Inline Buttons + Copy Toast)
+![Expeditions & Lifeform Discovery inline buttons and confirmation toast](./screenshots/01-expediciones-forma-de-vida.jpg)
+
+---
+
 ## Example Output (Forum Format)
 
 ```text
